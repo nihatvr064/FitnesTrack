@@ -1,0 +1,14 @@
+C:\Users\nihat\source\repos\FitnesTrack\FitnesTrack\bin\Debug\net8.0\FitnesTrack.exe
+C:\Users\nihat\source\repos\FitnesTrack\FitnesTrack\bin\Debug\net8.0\FitnesTrack.deps.json
+C:\Users\nihat\source\repos\FitnesTrack\FitnesTrack\bin\Debug\net8.0\FitnesTrack.runtimeconfig.json
+C:\Users\nihat\source\repos\FitnesTrack\FitnesTrack\bin\Debug\net8.0\FitnesTrack.dll
+C:\Users\nihat\source\repos\FitnesTrack\FitnesTrack\bin\Debug\net8.0\FitnesTrack.pdb
+C:\Users\nihat\source\repos\FitnesTrack\FitnesTrack\obj\Debug\net8.0\FitnesTrack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nihat\source\repos\FitnesTrack\FitnesTrack\obj\Debug\net8.0\FitnesTrack.AssemblyInfoInputs.cache
+C:\Users\nihat\source\repos\FitnesTrack\FitnesTrack\obj\Debug\net8.0\FitnesTrack.AssemblyInfo.cs
+C:\Users\nihat\source\repos\FitnesTrack\FitnesTrack\obj\Debug\net8.0\FitnesTrack.csproj.CoreCompileInputs.cache
+C:\Users\nihat\source\repos\FitnesTrack\FitnesTrack\obj\Debug\net8.0\FitnesTrack.dll
+C:\Users\nihat\source\repos\FitnesTrack\FitnesTrack\obj\Debug\net8.0\refint\FitnesTrack.dll
+C:\Users\nihat\source\repos\FitnesTrack\FitnesTrack\obj\Debug\net8.0\FitnesTrack.pdb
+C:\Users\nihat\source\repos\FitnesTrack\FitnesTrack\obj\Debug\net8.0\FitnesTrack.genruntimeconfig.cache
+C:\Users\nihat\source\repos\FitnesTrack\FitnesTrack\obj\Debug\net8.0\ref\FitnesTrack.dll

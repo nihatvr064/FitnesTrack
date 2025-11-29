@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nihat\\source\\repos\\FitnesTrack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA930BA-EBC6-EB87-5674-FFF7C632D730}|FitnesTrack\\FitnesTrack.csproj|c:\\users\\nihat\\source\\repos\\fitnestrack\\fitnestrack\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA930BA-EBC6-EB87-5674-FFF7C632D730}|FitnesTrack\\FitnesTrack.csproj|solutionrelative:fitnestrack\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA930BA-EBC6-EB87-5674-FFF7C632D730}|FitnesTrack\\FitnesTrack.csproj|c:\\users\\nihat\\source\\repos\\fitnestrack\\fitnestrack\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA930BA-EBC6-EB87-5674-FFF7C632D730}|FitnesTrack\\FitnesTrack.csproj|solutionrelative:fitnestrack\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\source\\repos\\FitnesTrack\\FitnesTrack\\Class1.cs",
+              "RelativeDocumentMoniker": "FitnesTrack\\Class1.cs",
+              "ToolTip": "C:\\Users\\nihat\\source\\repos\\FitnesTrack\\FitnesTrack\\Class1.cs",
+              "RelativeToolTip": "FitnesTrack\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:08:19.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\source\\repos\\FitnesTrack\\FitnesTrack\\Program.cs",
+              "RelativeDocumentMoniker": "FitnesTrack\\Program.cs",
+              "ToolTip": "C:\\Users\\nihat\\source\\repos\\FitnesTrack\\FitnesTrack\\Program.cs",
+              "RelativeToolTip": "FitnesTrack\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:00:06.755Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
